@@ -1,6 +1,4 @@
-# Welcome to the code_censor wiki!
-
-### What Code Censor will do?
+# What Code Censor will do?
 
 Code Censor will do everything like:
 * Functionality Check
